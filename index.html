@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Febri Aditya — Backend Developer | Portfolio</title>
-  <meta name="description" content="Portfolio Febri Aditya, Backend Developer yang berfokus pada pembangunan API, arsitektur sistem, database, dan infrastruktur yang scalable." />
+  <title>Eko Febriyanto — Software Engineer Backend | Portfolio</title>
+  <meta name="description" content="Portfolio Eko Febriyanto, Software Engineer Backend dengan pengalaman 7+ tahun di Golang, JavaScript, TypeScript, REST API, microservices, dan cloud-native systems." />
 
   <!-- Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -286,7 +286,6 @@
       margin-bottom: 16px;
     }
     .skill-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
-    .skill-card p { color: var(--text-muted); font-size: 0.9rem; }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .skill-tags span {
       font-size: 0.75rem;
@@ -296,54 +295,6 @@
       border: 1px solid var(--border);
       color: var(--text-muted);
     }
-
-    /* ====== Projects ====== */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-    }
-    .project-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      transition: transform 0.25s, border-color 0.25s;
-    }
-    .project-card:hover { transform: translateY(-6px); border-color: var(--accent); }
-
-    .project-thumb {
-      aspect-ratio: 16/10;
-      display: grid;
-      place-items: center;
-      font-size: 2.6rem;
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 700;
-      color: rgba(255,255,255,0.85);
-    }
-    .t1 { background: linear-gradient(135deg, #1e3a5f, #0f2540); }
-    .t2 { background: linear-gradient(135deg, #3b2a5f, #1e1440); }
-    .t3 { background: linear-gradient(135deg, #14403a, #0b2420); }
-
-    .project-body { padding: 24px; }
-    .project-body h3 { font-size: 1.1rem; margin-bottom: 8px; }
-    .project-body p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px; }
-    .project-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .project-tags span {
-      font-size: 0.72rem;
-      padding: 4px 11px;
-      border-radius: 999px;
-      background: rgba(108,155,255,0.1);
-      color: var(--accent);
-    }
-    .project-link {
-      display: inline-block;
-      margin-top: 14px;
-      color: var(--accent);
-      font-size: 0.88rem;
-      font-weight: 600;
-    }
-    .project-link:hover { text-decoration: underline; }
 
     /* ====== Experience ====== */
     .timeline {
@@ -373,6 +324,50 @@
     .timeline-item h3 { font-size: 1.08rem; margin: 6px 0 4px; }
     .timeline-item h4 { font-size: 0.9rem; color: var(--text-muted); font-weight: 500; margin-bottom: 8px; }
     .timeline-item p { color: var(--text-muted); font-size: 0.9rem; }
+    .timeline-item ul { list-style: none; margin-bottom: 12px; }
+    .timeline-item li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 6px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .timeline-item li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+    .achv-title {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 14px 0 6px;
+    }
+
+    /* ====== Education ====== */
+    .edu-card {
+      max-width: 720px;
+      margin-inline: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .edu-card .icon {
+      width: 46px; height: 46px;
+      flex-shrink: 0;
+      display: grid; place-items: center;
+      border-radius: 12px;
+      background: rgba(108,155,255,0.12);
+      font-size: 1.3rem;
+    }
+    .edu-card h3 { font-size: 1.05rem; margin-bottom: 4px; }
+    .edu-card h4 { font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
+    .edu-card .period { color: var(--accent); font-size: 0.82rem; font-weight: 600; display: block; margin-top: 6px; }
 
     /* ====== Contact ====== */
     .contact-box {
@@ -440,6 +435,7 @@
       .nav-links li { border-top: 1px solid var(--border); }
       .nav-links a { display: block; padding: 16px 6%; }
       .btn-nav { display: none; }
+      .edu-card { flex-direction: column; }
     }
   </style>
 </head>
@@ -449,12 +445,12 @@
   <!-- ====== Navbar ====== -->
   <header>
     <nav class="container">
-      <a href="#" class="brand">Febri<span>.dev</span></a>
+      <a href="#" class="brand">Eko<span>.dev</span></a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#tentang">Tentang</a></li>
         <li><a href="#keahlian">Keahlian</a></li>
-        <li><a href="#proyek">Proyek</a></li>
         <li><a href="#pengalaman">Pengalaman</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
       <a href="#kontak" class="btn-nav">Hubungi Saya</a>
@@ -466,23 +462,23 @@
   <section class="hero">
     <div class="container">
       <div class="hero-badge">
-        <span class="dot"></span> Tersedia untuk proyek baru
+        <span class="dot"></span> Software Engineer Backend · Jakarta
       </div>
-      <h1>Halo, saya Febri Aditya<br /><span>Backend Developer</span></h1>
+      <h1>Halo, saya Eko Febriyanto<br /><span>Software Engineer Backend</span></h1>
       <p>
-        Saya merancang dan membangun API, arsitektur sistem, dan database
-        yang cepat, aman, dan siap menangani jutaan request — mesin di balik layar produk digital.
+        Software Engineer dengan pengalaman 7+ tahun di backend development,
+        dengan fondasi kuat di Golang, JavaScript, dan TypeScript.
       </p>
       <div class="hero-actions">
-        <a href="#proyek" class="btn btn-primary">Lihat Portofolio →</a>
-        <a href="#kontak" class="btn btn-ghost">Download CV</a>
+        <a href="#pengalaman" class="btn btn-primary">Lihat Pengalaman →</a>
+        <a href="#kontak" class="btn btn-ghost">Hubungi Saya</a>
       </div>
 
       <div class="stats">
-        <div class="stat reveal"><strong>5+</strong><span>Tahun Pengalaman</span></div>
-        <div class="stat reveal"><strong>40+</strong><span>Proyek &amp; API Selesai</span></div>
-        <div class="stat reveal"><strong>99.9%</strong><span>Uptime Sistem</span></div>
-        <div class="stat reveal"><strong>10M+</strong><span>Request / Bulan Ditangani</span></div>
+        <div class="stat reveal"><strong>7+</strong><span>Tahun Pengalaman</span></div>
+        <div class="stat reveal"><strong>5</strong><span>Perusahaan</span></div>
+        <div class="stat reveal"><strong>~50%</strong><span>Pengurangan Response Time Query</span></div>
+        <div class="stat reveal"><strong>90%+</strong><span>Fitur Bebas Bug Kritis</span></div>
       </div>
     </div>
   </section>
@@ -496,29 +492,31 @@
       </div>
       <div class="about-grid">
         <div class="about-photo reveal">
-          <!-- Ganti src dengan foto Anda: <img src="foto.jpg" alt="Foto Febri"> -->
+          <!-- Ganti src dengan foto Anda: <img src="foto.jpg" alt="Foto Eko Febriyanto"> -->
           <div class="placeholder">
             <div style="font-size:3rem; margin-bottom:10px;">👤</div>
             Foto profil Anda di sini
           </div>
         </div>
         <div class="about-text reveal">
-          <h3>Backend Engineer yang berfokus pada sistem yang scalable</h3>
+          <h3>Software Engineer Backend</h3>
           <p>
-            Saya adalah backend developer dengan pengalaman lebih dari 5 tahun
-            membangun sistem di balik berbagai produk digital — mulai dari REST &amp; GraphQL API,
-            arsitektur microservices, hingga pipeline data berskala besar.
+            Software Engineer dengan pengalaman 7+ tahun yang berfokus pada backend development,
+            dengan fondasi kuat di Golang, JavaScript, dan TypeScript. Terampil membangun sistem
+            yang scalable dan performant di domain SaaS, fintech, dan logistik. Berpengalaman dalam
+            merancang RESTful API, mengembangkan microservices, dan mengimplementasikan integrasi sistem
+            di lingkungan cloud-native.
           </p>
           <p>
-            Bagi saya, sistem yang baik bukan hanya "berjalan", tapi juga cepat, aman,
-            mudah dirawat, dan tidak tumbang saat penggunanya bertambah banyak.
-            Saya menulis kode dengan testing yang rapi dan memantau performa hingga level query database.
+            Pernah berkontribusi pada layanan kritis seperti payment gateway, transport management system,
+            dan SaaS invoicing platform. Passionate about clean code, continuous learning, dan membangun
+            software dengan dampak nyata.
           </p>
           <div class="about-info">
-            <div><span>Nama</span>Febri Aditya</div>
+            <div><span>Nama</span>Eko Febriyanto</div>
             <div><span>Lokasi</span>Jakarta, Indonesia</div>
-            <div><span>Email</span>febri@email.com</div>
-            <div><span>Status</span>Freelance / Full-time</div>
+            <div><span>Email</span>ekofebri.tech@gmail.com</div>
+            <div><span>Telepon</span>+62 819-3257-7175</div>
           </div>
         </div>
       </div>
@@ -534,113 +532,71 @@
       </div>
       <div class="skills-grid">
         <div class="skill-card reveal">
+          <div class="icon">💻</div>
+          <h3>Programming Languages</h3>
+          <div class="skill-tags"><span>Golang</span><span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>PHP</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">🧩</div>
+          <h3>Backend Frameworks</h3>
+          <div class="skill-tags"><span>Gin (Golang)</span><span>NestJS</span><span>Restify</span><span>LoopBack</span></div>
+        </div>
+        <div class="skill-card reveal">
           <div class="icon">🔌</div>
           <h3>API Development</h3>
-          <p>Merancang &amp; membangun REST dan GraphQL API yang cepat, terdokumentasi, dan aman.</p>
-          <div class="skill-tags"><span>REST</span><span>GraphQL</span><span>gRPC</span><span>OpenAPI</span></div>
+          <div class="skill-tags"><span>REST API</span><span>gRPC</span><span>Authentication</span><span>Authorization</span></div>
         </div>
         <div class="skill-card reveal">
           <div class="icon">🗄️</div>
-          <h3>Database &amp; Modeling</h3>
-          <p>Desain skema, optimasi query, indexing, dan replikasi untuk performa maksimal.</p>
-          <div class="skill-tags"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span></div>
+          <h3>Database Management</h3>
+          <div class="skill-tags"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span></div>
         </div>
         <div class="skill-card reveal">
           <div class="icon">🏗️</div>
-          <h3>Arsitektur Sistem</h3>
-          <p>Microservices, message queue, caching, dan event-driven architecture.</p>
-          <div class="skill-tags"><span>Microservices</span><span>RabbitMQ</span><span>Kafka</span><span>System Design</span></div>
+          <h3>System Design &amp; Architecture</h3>
+          <div class="skill-tags"><span>Microservices</span><span>Event-Driven Architecture</span><span>Real-Time Systems</span><span>Scalable System Design</span></div>
         </div>
         <div class="skill-card reveal">
           <div class="icon">🚀</div>
           <h3>DevOps &amp; Deployment</h3>
-          <p>Containerization, CI/CD, monitoring, dan deployment di cloud.</p>
-          <div class="skill-tags"><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>AWS</span></div>
+          <div class="skill-tags"><span>Docker</span><span>Kubernetes</span><span>AWS Lambda</span><span>Serverless Framework</span><span>CI/CD</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">☁️</div>
+          <h3>Cloud &amp; Infrastructure</h3>
+          <div class="skill-tags"><span>AWS (Lambda)</span><span>Containerization</span></div>
         </div>
         <div class="skill-card reveal">
           <div class="icon">🧪</div>
-          <h3>Testing &amp; Quality</h3>
-          <p>Unit test, integration test, dan load testing untuk kode yang solid.</p>
-          <div class="skill-tags"><span>PHPUnit</span><span>Jest</span><span>k6</span><span>Postman</span></div>
+          <h3>Testing &amp; Quality Assurance</h3>
+          <div class="skill-tags"><span>Unit Testing</span><span>Integration Testing</span><span>Test Coverage</span><span>Bug Resolution</span></div>
         </div>
         <div class="skill-card reveal">
           <div class="icon">🔐</div>
           <h3>Security</h3>
-          <p>Autentikasi, otorisasi, dan praktik keamanan aplikasi standar industri.</p>
-          <div class="skill-tags"><span>JWT</span><span>OAuth2</span><span>Rate Limiting</span><span>OWASP</span></div>
+          <div class="skill-tags"><span>Token-based Authentication</span><span>RBAC</span><span>Secure API Design</span></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====== Proyek ====== -->
-  <section id="proyek">
-    <div class="container">
-      <div class="section-title reveal">
-        <small>Portfolio</small>
-        <h2>Proyek Pilihan</h2>
-      </div>
-      <div class="projects-grid">
-        <article class="project-card reveal">
-          <div class="project-thumb t1">01</div>
-          <div class="project-body">
-            <h3>TokoPay — Payment Gateway API</h3>
-            <p>Gateway pembayaran yang menghubungkan 6+ penyedia (QRIS, VA, e-wallet). Menangani 2M+ transaksi/bulan dengan idempotency dan reconciliation otomatis.</p>
-            <div class="project-tags"><span>Go</span><span>PostgreSQL</span><span>Kafka</span><span>Docker</span></div>
-            <a href="#" class="project-link">Lihat Detail →</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-thumb t2">02</div>
-          <div class="project-body">
-            <h3>RideIn — Matching Service</h3>
-            <p>Backend layanan pencocokan driver-penumpang realtime via WebSocket, dengan geospatial query dan load test 10k koneksi paralel.</p>
-            <div class="project-tags"><span>Node.js</span><span>Redis</span><span>PostGIS</span><span>WebSocket</span></div>
-            <a href="#" class="project-link">Lihat Detail →</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-thumb t3">03</div>
-          <div class="project-body">
-            <h3>EduCore — Sistem LMS Microservices</h3>
-            <p>Arsitektur microservices untuk e-learning: auth, course, grading, notifikasi. CI/CD penuh dengan deploy nol-downtime.</p>
-            <div class="project-tags"><span>Laravel</span><span>gRPC</span><span>Kubernetes</span><span>RabbitMQ</span></div>
-            <a href="#" class="project-link">Lihat Detail →</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-thumb t1">04</div>
-          <div class="project-body">
-            <h3>LogisticX — API Order Tracking</h3>
-            <p>API tracking logistik untuk 40+ mitra kurir, lengkap dengan webhook, retry mechanism, dan SLA p99 &lt; 120ms.</p>
-            <div class="project-tags"><span>NestJS</span><span>MongoDB</span><span>AWS SQS</span></div>
-            <a href="#" class="project-link">Lihat Detail →</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-thumb t2">05</div>
-          <div class="project-body">
-            <h3>DataSync — ETL Pipeline</h3>
-            <p>Pipeline ETL memproses 5 juta baris data harian dari 12 sumber ke data warehouse, dengan monitoring dan alerting otomatis.</p>
-            <div class="project-tags"><span>Python</span><span>Airflow</span><span>BigQuery</span></div>
-            <a href="#" class="project-link">Lihat Detail →</a>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-thumb t3">06</div>
-          <div class="project-body">
-            <h3>AuthNusa — Identity &amp; Access Service</h3>
-            <p>Single Sign-On (SSO) terpusat untuk 20+ aplikasi internal: OAuth2, RBAC, audit log, dan rate limiting berbasis Redis.</p>
-            <div class="project-tags"><span>Go</span><span>OAuth2</span><span>Redis</span><span>PostgreSQL</span></div>
-            <a href="#" class="project-link">Lihat Detail →</a>
-          </div>
-        </article>
+        <div class="skill-card reveal">
+          <div class="icon">🔀</div>
+          <h3>Version Control &amp; Collaboration</h3>
+          <div class="skill-tags"><span>Git</span><span>GitHub/GitLab</span><span>Agile Methodologies</span><span>Code Reviews</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">📈</div>
+          <h3>Monitoring &amp; Performance</h3>
+          <div class="skill-tags"><span>Query Optimization</span><span>API Performance Tuning</span><span>Production Monitoring</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">🤝</div>
+          <h3>Soft Skills</h3>
+          <div class="skill-tags"><span>Problem-Solving</span><span>Collaboration</span><span>Communication</span><span>Adaptability</span><span>Ownership</span><span>Time Management</span><span>Attention to Detail</span><span>Continuous Learning</span></div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ====== Pengalaman ====== -->
-  <section id="pengalaman" style="background: var(--bg-soft);">
+  <section id="pengalaman">
     <div class="container">
       <div class="section-title reveal">
         <small>Pengalaman</small>
@@ -648,22 +604,93 @@
       </div>
       <div class="timeline">
         <div class="timeline-item reveal">
-          <span class="period">2023 — Sekarang</span>
-          <h3>Senior Backend Engineer</h3>
-          <h4>Tech Nusantara — Jakarta</h4>
-          <p>Memimpin migrasi monolith ke microservices (traffic 10M+ request/bulan), merancang sistem pembayaran, dan menurunkan biaya server 35% lewat optimasi caching &amp; query.</p>
+          <span class="period">Nov 2024 – Sekarang · Jakarta</span>
+          <h3>Software Engineer Backend</h3>
+          <h4>Coding Solution</h4>
+          <ul>
+            <li>Translated SQL stored procedures into business logic in Golang, enabling better maintainability, testability, and alignment with modern service-oriented architecture.</li>
+            <li>Implemented REST API security controls following OWASP best practices, including input validation, authentication, authorization, and rate limiting, significantly reducing potential vulnerabilities and enhancing overall system security.</li>
+            <li>Rewrite backend services from .NET Core to Golang, improving application performance and reducing infrastructure overhead through a lightweight and efficient codebase.</li>
+          </ul>
+          <p class="achv-title">Key Achievements</p>
+          <ul>
+            <li>Consistently delivered backend features and services 100% on time, meeting project deadlines and sprint goals through effective planning and execution.</li>
+            <li>Maintained high code quality standards, with over 90% of deployed features free from critical bugs, contributing to system stability and reduced post-release incidents.</li>
+            <li>Provided a two-month post-delivery support guarantee for every feature developed, ensuring timely issue resolution and building trust with stakeholders and product teams.</li>
+          </ul>
         </div>
         <div class="timeline-item reveal">
-          <span class="period">2021 — 2023</span>
+          <span class="period">Oct 2022 – Oct 2024 · Jakarta</span>
+          <h3>Software Engineer Backend</h3>
+          <h4>Fazz</h4>
+          <ul>
+            <li>Built the backend system of a SNAP-compliant payment gateway backend, enabling seamless support for Virtual Account, Direct Debit, and remittance features.</li>
+            <li>Designed and maintained an optimized MySQL database schema to support high-volume transactions while ensuring data consistency and integrity.</li>
+            <li>Built robust RESTful and gRPC APIs to power both merchant and internal dashboards, enabling real-time access to transaction data, reports, and payment status tracking.</li>
+            <li>Refactored and optimized backend codebase in response to evolving product and business requirements, improving system scalability, performance, and maintainability.</li>
+            <li>Utilized technologies such as Golang (Gin), MySQL, Redis, Docker, Kubernetes, REST API, and gRPC to build scalable, reliable, and production-ready backend services.</li>
+          </ul>
+          <p class="achv-title">Key Achievements</p>
+          <ul>
+            <li>Built a SNAP-compliant payment gateway backend until obtaining License from BI (Category 2 of PJP License) to operate legally.</li>
+            <li>Built a FDS (Fraud Detection System) and a Reconciliation System as support system for payment gateway.</li>
+          </ul>
+        </div>
+        <div class="timeline-item reveal">
+          <span class="period">Oct 2021 – Sept 2022 · Jakarta</span>
+          <h3>Software Engineer Backend</h3>
+          <h4>Ritase</h4>
+          <ul>
+            <li>Developed and enhanced backend features for a logistics platform, including shipment tracking and vehicle safety checklist modules, improving operational visibility and compliance across delivery operations.</li>
+            <li>Designed and optimized database schemas for new features and legacy feature enhancements, ensuring data integrity, scalability, and performance for evolving business needs.</li>
+            <li>Resolved production bugs and implemented unit tests to improve code reliability and maintain test coverage across critical service components.</li>
+            <li>Optimized existing complex database queries to reduce response times (~50%) and improve API performance, contributing to a more efficient and responsive user experience.</li>
+            <li>Deployed and maintained backend services in a production environment using Serverless Framework on AWS Lambda, ensuring high availability and scalability with minimal operational overhead.</li>
+          </ul>
+          <p class="achv-title">Key Achievements</p>
+          <ul>
+            <li>Optimized complex database queries, significantly reducing API response times (~50%).</li>
+          </ul>
+        </div>
+        <div class="timeline-item reveal">
+          <span class="period">May 2020 – Dec 2021 · Jakarta</span>
           <h3>Backend Developer</h3>
-          <h4>Digital Agency ID — Bandung</h4>
-          <p>Membangun 30+ REST API untuk klien dari berbagai industri: e-commerce, logistik, dan fintech. Fokus pada Laravel, Node.js, dan integrasi pihak ketiga.</p>
+          <h4>CODEX powered by Telkom Indonesia</h4>
+          <ul>
+            <li>Migrated legacy PHP services to Node.js services using the Restify framework, focusing on critical modules such as authentication, authorization, subscription, and notification systems to improve scalability and maintainability.</li>
+            <li>Redesigned and implemented authentication and authorization flows, introducing token-based security and role-based access control to strengthen system security and user management.</li>
+            <li>Built subscription management logic to support tiered access and billing events, enabling flexible product offerings and improving billing workflows.</li>
+            <li>Developed notification services using event-driven architecture to handle real-time user alerts across multiple channels, increasing system responsiveness and engagement.</li>
+            <li>Designed and optimized NoSQL schemas using MongoDB for application data and Elasticsearch for fast and accurate search functionality, improving performance and scalability for key data access patterns.</li>
+          </ul>
         </div>
         <div class="timeline-item reveal">
-          <span class="period">2019 — 2021</span>
-          <h3>Junior Backend Developer</h3>
-          <h4>WebStudio — Remote</h4>
-          <p>Mulai karier dengan membangun API CRUD, mengelola database MySQL, dan belajar best practice keamanan, testing, serta deployment.</p>
+          <span class="period">Sept 2019 – May 2020 · Jakarta</span>
+          <h3>Backend Programmer</h3>
+          <h4>Paper.id</h4>
+          <ul>
+            <li>Refactored legacy backend from LoopBack to NestJS, improving code structure and scalability.</li>
+            <li>Designed and implemented a secure RBAC system to control user access across different modules.</li>
+            <li>Built and deployed a real-time notification service for both internal events and external user communication.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Pendidikan ====== -->
+  <section id="pendidikan" style="background: var(--bg-soft);">
+    <div class="container">
+      <div class="section-title reveal">
+        <small>Pendidikan</small>
+        <h2>Riwayat Pendidikan</h2>
+      </div>
+      <div class="edu-card reveal">
+        <div class="icon">🎓</div>
+        <div>
+          <h3>Informatics Engineering</h3>
+          <h4>Amikom Purwokerto University — Bachelor Degree</h4>
+          <span class="period">2014 – 2018</span>
         </div>
       </div>
     </div>
@@ -675,14 +702,14 @@
       <div class="contact-box reveal">
         <h2>Punya Proyek? Mari Bekerja Sama 🚀</h2>
         <p>
-          Saya terbuka untuk proyek freelance, kerja sama, atau posisi full-time sebagai backend engineer.
+          Terbuka untuk diskusi proyek, kerja sama, atau posisi sebagai backend engineer.
           Hubungi saya dan ceritakan kebutuhan sistem Anda.
         </p>
         <div class="contact-links">
-          <a href="mailto:febri@email.com">✉️ febri@email.com</a>
-          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">💬 WhatsApp</a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener">💼 LinkedIn</a>
-          <a href="https://github.com" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="mailto:ekofebri.tech@gmail.com">✉️ ekofebri.tech@gmail.com</a>
+          <a href="https://wa.me/6281932577175" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <a href="https://www.linkedin.com/in/ekofebri" target="_blank" rel="noopener">💼 LinkedIn</a>
+          <a href="https://github.com/Ekofebri9" target="_blank" rel="noopener">🐙 GitHub</a>
         </div>
       </div>
     </div>
@@ -691,7 +718,7 @@
   <!-- ====== Footer ====== -->
   <footer>
     <div class="container">
-      © 2026 Febri Aditya. Dibuat dengan ❤️ — Semua hak dilindungi.
+      © 2026 Eko Febriyanto. Dibuat dengan ❤️ — Semua hak dilindungi.
     </div>
   </footer>
 
